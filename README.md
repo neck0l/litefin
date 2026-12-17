@@ -271,3 +271,7 @@ If Litefin is useful to you, please consider supporting the development:
 ## License
 
 Litefin is subject to the terms of the **Mozilla Public License, v. 2.0**. See the [LICENSE](LICENSE) file for more details.
+
+---
+
+This project is completely free and open-source. If you enjoy it and feel like buying me a coffee, you can optionally tip on [Ko-fi](https://ko-fi.com/neck0l) — zero pressure.
